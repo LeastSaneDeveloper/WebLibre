@@ -26,7 +26,13 @@ It is a community-driven project and every voice is heard with rapid iteration a
 
 > **AI Usage Disclaimer**
 >
-> This code was made with the help of LLMs.
+> This code was made with the help of these LLMs:
+>
+> - Anthropic
+> - OpenAI
+> - Z.AI
+> - DeepSeek
+> - MoonshotAI
 
 <p align="center">
   <a href="https://liberapay.com/FaFre/donate">
